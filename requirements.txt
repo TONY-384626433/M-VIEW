@@ -1,0 +1,15 @@
+# 说明：DGL 与 PyTorch 需按本机 CUDA 版本安装对应 wheel，
+# 请参考 https://www.dgl.ai/pages/start.html
+#
+# 原实现环境（参考）：Python 3.8 / torch 1.7.1 / dgl 0.6.0 / numpy 1.19
+# 注意：当前代码使用 dgl.graph 与 import dgl.sparse，需要 DGL >= 0.9
+
+torch>=1.7.1
+dgl>=0.9
+
+numpy>=1.19.2
+scipy>=1.6.1
+scikit-learn>=0.24.1
+networkx>=2.5
+pandas>=1.2.2
+matplotlib>=3.3.4

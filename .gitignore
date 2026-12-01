@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 中间产物（首次运行会自动生成，体积很大，不入库）
+data/diff_*.npy
+*.npy
+*.pkl
+*.pt
+*.pth
+*.log
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
